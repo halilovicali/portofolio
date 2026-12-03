@@ -17,7 +17,7 @@ export function SiteShell({children}: {children: React.ReactNode}) {
   return (
     <div className="site-frame">
       <header className="mobile-header">
-        <Link className="monogram" href="/" aria-label="Ali Halilović — Home">AH</Link>
+        <Link className="monogram" href="/" aria-label="Ali Halilović - Home">AH</Link>
         <button className="menu-button" type="button" onClick={() => setMenuOpen((open) => !open)} aria-expanded={menuOpen}>
           {menuOpen ? 'Close menu' : 'Menu'}
         </button>
@@ -25,7 +25,7 @@ export function SiteShell({children}: {children: React.ReactNode}) {
 
       <aside className={`sidebar${menuOpen ? ' is-open' : ''}`}>
         <div>
-          <Link className="monogram desktop-monogram" href="/" aria-label="Ali Halilović — Home">AH</Link>
+          <Link className="monogram desktop-monogram" href="/" aria-label="Ali Halilović - Home">AH</Link>
           <div className="identity">
             <strong>Ali Halilović</strong>
             <span>Full-stack developer</span>
@@ -38,9 +38,6 @@ export function SiteShell({children}: {children: React.ReactNode}) {
           </Link>
           <Link className={currentSection === 'projects' ? 'active' : ''} href="/projects/">
             <span>02</span>Projects
-          </Link>
-          <Link href="/#about">
-            <span>03</span>About
           </Link>
         </nav>
 
