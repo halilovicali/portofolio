@@ -67,7 +67,6 @@ export default function HomePage() {
             <p className="section-kicker">Working set</p>
             <h2 id="skills-title">Tools I reach for.</h2>
           </div>
-          <p className="privacy-note">A public CV download is intentionally omitted. A focused résumé is available on request.</p>
         </div>
         <ul className="skills-list" aria-label="Skills">
           {skills.map((skill) => <li key={skill}>{skill}</li>)}

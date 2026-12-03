@@ -60,7 +60,6 @@ export function SiteShell({children}: {children: React.ReactNode}) {
         {children}
         <footer>
           <p>Designed and built by Ali Halilović.</p>
-          <p>Next.js · Static export · No tracking</p>
         </footer>
       </div>
     </div>

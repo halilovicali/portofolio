@@ -631,14 +631,6 @@ main {
   gap: 40px;
 }
 
-.privacy-note {
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.65;
-  margin: 0;
-  max-width: 390px;
-}
-
 .skills-list {
   border-left: 1px solid var(--line);
   border-top: 1px solid var(--line);
