@@ -1,0 +1,74 @@
+{
+  "Meta": {
+    "title": "Ali Halilović — Full-stack developer",
+    "description": "Portfolio of Ali Halilović, a full-stack developer building useful, thoughtful software."
+  },
+  "Nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "about": "About",
+    "external": "Elsewhere",
+    "menu": "Menu",
+    "close": "Close menu"
+  },
+  "Theme": {
+    "light": "Use light theme",
+    "dark": "Use dark theme"
+  },
+  "Locale": {
+    "label": "Language",
+    "en": "English",
+    "bs": "Bosanski"
+  },
+  "Home": {
+    "eyebrow": "Full-stack developer · Bosnia and Herzegovina",
+    "headingLine1": "I build useful software",
+    "headingLine2": "with a quiet point of view.",
+    "intro": "I'm Ali Halilović, a full-stack developer working across product interfaces, web systems and the occasional Android experiment. I care about software that feels considered, direct and genuinely useful.",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "featuredLabel": "Featured project",
+    "allProjects": "View all projects",
+    "aboutLabel": "A little context",
+    "aboutHeading": "Product-minded, end to end.",
+    "aboutBody": "I currently work on collaborative product software, taking features from early decisions through frontend, backend and deployment. My recent work includes service-management workflows, public sharing systems, granular access controls, collaborative editing and AI-assisted product features.",
+    "experience": "Experience",
+    "experienceValue": "Full-stack development since 2022",
+    "focus": "Current focus",
+    "focusValue": "Web products, developer experience and thoughtful interfaces",
+    "education": "Education",
+    "educationValue": "Software Engineering, FIT Mostar",
+    "skillsLabel": "Working set",
+    "skillsHeading": "Tools I reach for.",
+    "privacyNote": "A public CV download is intentionally omitted. A focused résumé is available on request."
+  },
+  "Projects": {
+    "eyebrow": "Selected work · 2026",
+    "heading": "Projects built around real annoyances.",
+    "intro": "Small, opinionated products that trade noise for clarity. Both are actively evolving.",
+    "repo": "Source code",
+    "visit": "Open project",
+    "back": "Back home",
+    "status": {
+      "building": "Work in progress",
+      "maintained": "Active · improving",
+      "complete": "Complete"
+    },
+    "nim": {
+      "name": "nim",
+      "kind": "Android launcher",
+      "description": "A private, text-first Android launcher for a deliberately minimal home screen—with configurable app sets, gestures, weather and typography without the usual visual noise.",
+      "imageAlt": "nim launcher wordmark"
+    },
+    "primjerak": {
+      "name": "Primjerak",
+      "kind": "Browser extension",
+      "description": "A Chrome extension for private notes, listing organization and deterministic vehicle recognition on pik.ba—designed to turn vague car ads into better questions.",
+      "imageAlt": "Primjerak wordmark"
+    }
+  },
+  "Footer": {
+    "built": "Designed and built by Ali Halilović.",
+    "note": "Next.js · Static export · No tracking"
+  }
+}

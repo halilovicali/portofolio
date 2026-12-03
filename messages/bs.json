@@ -1,0 +1,74 @@
+{
+  "Meta": {
+    "title": "Ali Halilović — Full-stack developer",
+    "description": "Portfolio Alija Halilovića, full-stack developera koji gradi korisne i promišljene softverske proizvode."
+  },
+  "Nav": {
+    "home": "Početna",
+    "projects": "Projekti",
+    "about": "O meni",
+    "external": "Mreže",
+    "menu": "Meni",
+    "close": "Zatvori meni"
+  },
+  "Theme": {
+    "light": "Uključi svijetlu temu",
+    "dark": "Uključi tamnu temu"
+  },
+  "Locale": {
+    "label": "Jezik",
+    "en": "English",
+    "bs": "Bosanski"
+  },
+  "Home": {
+    "eyebrow": "Full-stack developer · Bosna i Hercegovina",
+    "headingLine1": "Gradim koristan softver",
+    "headingLine2": "s mirnim stavom.",
+    "intro": "Ja sam Ali Halilović, full-stack developer koji radi na interfejsima, web sistemima i povremenim Android eksperimentima. Važno mi je da softver djeluje promišljeno, direktno i zaista korisno.",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "featuredLabel": "Izdvojeni projekat",
+    "allProjects": "Svi projekti",
+    "aboutLabel": "Ukratko",
+    "aboutHeading": "Od ideje do proizvoda.",
+    "aboutBody": "Trenutno radim na kolaborativnom produktnom softveru i vodim funkcionalnosti od prvih odluka, preko frontenda i backenda, do isporuke. U skorijem radu bavio sam se service-management procesima, javnim dijeljenjem, detaljnim kontrolama pristupa, kolaborativnim uređivanjem i AI funkcionalnostima.",
+    "experience": "Iskustvo",
+    "experienceValue": "Full-stack razvoj od 2022.",
+    "focus": "Trenutni fokus",
+    "focusValue": "Web proizvodi, developer experience i promišljeni interfejsi",
+    "education": "Obrazovanje",
+    "educationValue": "Softverski inženjering, FIT Mostar",
+    "skillsLabel": "Alati",
+    "skillsHeading": "Tehnologije koje koristim.",
+    "privacyNote": "Javno preuzimanje CV-a je namjerno izostavljeno. Sažeti CV je dostupan na zahtjev."
+  },
+  "Projects": {
+    "eyebrow": "Odabrani radovi · 2026",
+    "heading": "Projekti nastali iz stvarnih problema.",
+    "intro": "Mali proizvodi s jasnim stavom koji buku mijenjaju jednostavnošću. Oba se aktivno razvijaju.",
+    "repo": "Izvorni kod",
+    "visit": "Otvori projekat",
+    "back": "Nazad na početnu",
+    "status": {
+      "building": "U izradi",
+      "maintained": "Aktivno · unapređuje se",
+      "complete": "Završeno"
+    },
+    "nim": {
+      "name": "nim",
+      "kind": "Android launcher",
+      "description": "Privatan, tekstualni Android launcher za namjerno minimalističan početni ekran—s prilagodljivim setovima aplikacija, gestama, vremenom i tipografijom, bez uobičajene vizuelne buke.",
+      "imageAlt": "nim launcher logotip"
+    },
+    "primjerak": {
+      "name": "Primjerak",
+      "kind": "Ekstenzija za preglednik",
+      "description": "Chrome ekstenzija za privatne bilješke, organizaciju oglasa i determinističko prepoznavanje vozila na pik.ba—osmišljena da nejasne oglase pretvori u bolja pitanja.",
+      "imageAlt": "Primjerak logotip"
+    }
+  },
+  "Footer": {
+    "built": "Dizajnirao i izradio Ali Halilović.",
+    "note": "Next.js · Statički export · Bez praćenja"
+  }
+}
