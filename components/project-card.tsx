@@ -1,20 +1,18 @@
 import Image from 'next/image';
 import type {Project} from '@/lib/projects';
-import type {Locale} from '@/i18n/routing';
 
-type Translator = {
-  (key: string): string;
-};
+const statusLabels = {
+  building: 'Work in progress',
+  maintained: 'Active · improving',
+  complete: 'Complete'
+} as const;
 
 export function ProjectCard({
   project,
-  featured = false,
-  translations: t
+  featured = false
 }: {
   project: Project;
   featured?: boolean;
-  locale: Locale;
-  translations: Translator;
 }) {
   const isNim = project.slug === 'nim';
 
@@ -46,29 +44,29 @@ export function ProjectCard({
           <Image
             className={`project-logo ${isNim ? 'nim-logo' : 'primjerak-logo'}`}
             src={isNim ? '/projects/nim-logo.png' : '/projects/primjerak-logo.png'}
-            alt={t(`${project.slug}.imageAlt`)}
+            alt={project.imageAlt}
             width={isNim ? 2000 : 1163}
             height={isNim ? 2000 : 421}
           />
         </div>
-        <span className={`status-badge status-${project.status}`}>{t(`status.${project.status}`)}</span>
+        <span className={`status-badge status-${project.status}`}>{statusLabels[project.status]}</span>
       </div>
 
       <div className="project-details">
         <div className="project-heading">
           <div>
-            <span>{t(`${project.slug}.kind`)}</span>
-            <h3>{t(`${project.slug}.name`)}</h3>
+            <span>{project.kind}</span>
+            <h3>{project.name}</h3>
           </div>
           <span className="project-year">{project.year}</span>
         </div>
-        <p>{t(`${project.slug}.description`)}</p>
+        <p>{project.description}</p>
         <div className="project-footer">
           <ul aria-label="Technologies">
             {project.technologies.map((technology) => <li key={technology}>{technology}</li>)}
           </ul>
           <a href={project.repository} target="_blank" rel="noreferrer">
-            {t('repo')} <span aria-hidden="true">↗</span>
+            Source code <span aria-hidden="true">↗</span>
           </a>
         </div>
       </div>

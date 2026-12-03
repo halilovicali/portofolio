@@ -1,12 +1,10 @@
 'use client';
 
-import {useTranslations} from 'next-intl';
 import {useEffect, useState} from 'react';
 
 type Theme = 'light' | 'dark';
 
 export function ThemeToggle() {
-  const t = useTranslations('Theme');
   const [theme, setTheme] = useState<Theme>('light');
 
   useEffect(() => {
@@ -22,7 +20,7 @@ export function ThemeToggle() {
   }
 
   return (
-    <button className="theme-toggle" type="button" onClick={toggleTheme} aria-label={theme === 'dark' ? t('light') : t('dark')}>
+    <button className="theme-toggle" type="button" onClick={toggleTheme} aria-label={theme === 'dark' ? 'Use light theme' : 'Use dark theme'}>
       <span aria-hidden="true" className="theme-icon">{theme === 'dark' ? '☼' : '●'}</span>
     </button>
   );

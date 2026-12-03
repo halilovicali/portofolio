@@ -201,6 +201,10 @@ p {
   padding-top: 20px;
 }
 
+.preferences.theme-only {
+  justify-content: flex-end;
+}
+
 .locale-switch {
   align-items: center;
   color: var(--faint);
