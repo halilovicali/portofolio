@@ -16,21 +16,9 @@ export const metadata: Metadata = {
   }
 };
 
-const themeScript = `
-  try {
-    const stored = localStorage.getItem('theme');
-    const theme = stored || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-    document.documentElement.dataset.theme = theme;
-    document.documentElement.style.colorScheme = theme;
-  } catch (_) {}
-`;
-
 export default function RootLayout({children}: Readonly<{children: React.ReactNode}>) {
   return (
-    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
-      <head>
-        <script dangerouslySetInnerHTML={{__html: themeScript}} />
-      </head>
+    <html lang="en" data-scroll-behavior="smooth">
       <body><SiteShell>{children}</SiteShell></body>
     </html>
   );

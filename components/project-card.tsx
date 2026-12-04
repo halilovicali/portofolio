@@ -26,7 +26,7 @@ export function ProjectCard({project}: {project: Project}) {
         <div>
           <h3>{project.name}</h3>
           <p>{project.kind}</p>
-          <span className={`compact-project-status progress-${project.status}`}><span className="progress-mark" aria-hidden="true">{project.status === 'complete' ? '✓' : ''}</span>{statusLabels[project.status]}</span>
+          <span className={`compact-project-status progress-${project.status}`}>{statusLabels[project.status]}</span>
         </div>
       </div>
       <p className="featured-project-description">{project.description}</p>

@@ -13,7 +13,7 @@ export default function ProjectsPage() {
       <section className="projects-hero section-pad">
         <p className="eyebrow reveal">Selected work</p>
         <h1 className="page-title reveal reveal-delay-1">Projects built around real annoyances.</h1>
-        <p className="page-intro reveal reveal-delay-2">Small, opinionated products that solve at least <em>one</em> problem.</p>
+        <p className="page-intro reveal reveal-delay-2">A few ideas I’ve turned into working software.</p>
       </section>
 
       <section className="content-section project-grid" aria-label="Projects built around real annoyances.">

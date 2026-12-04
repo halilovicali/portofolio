@@ -3,7 +3,6 @@
 import Link from 'next/link';
 import {usePathname} from 'next/navigation';
 import {useEffect, useState} from 'react';
-import {ThemeToggle} from './theme-toggle';
 
 export function SiteShell({children}: {children: React.ReactNode}) {
   const pathname = usePathname();
@@ -46,9 +45,6 @@ export function SiteShell({children}: {children: React.ReactNode}) {
             <span className="mini-label">Elsewhere</span>
             <a href="https://github.com/halilovicali" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
             <a href="https://www.linkedin.com/in/alihalilovic/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-          </div>
-          <div className="preferences theme-only">
-            <ThemeToggle />
           </div>
         </div>
       </aside>
