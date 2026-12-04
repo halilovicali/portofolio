@@ -1,6 +1,13 @@
 import type {Metadata} from 'next';
+import {Cascadia_Code} from 'next/font/google';
 import {SiteShell} from '@/components/site-shell';
 import './globals.css';
+
+const cascadiaCode = Cascadia_Code({
+  subsets: ['latin'],
+  variable: '--font-cascadia',
+  display: 'swap'
+});
 
 export const metadata: Metadata = {
   title: {
@@ -18,7 +25,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({children}: Readonly<{children: React.ReactNode}>) {
   return (
-    <html lang="en" data-scroll-behavior="smooth">
+    <html lang="en" className={cascadiaCode.variable} data-scroll-behavior="smooth">
       <body><SiteShell>{children}</SiteShell></body>
     </html>
   );

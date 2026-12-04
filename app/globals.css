@@ -11,7 +11,7 @@
   --accent-contrast: #ffffff;
   --sidebar-width: 280px;
   --page-gutter: clamp(24px, 5vw, 76px);
-  --font-mono: ui-monospace, "SFMono-Regular", "Cascadia Code", "Roboto Mono", "Liberation Mono", monospace;
+  --font-mono: var(--font-cascadia);
 }
 
 @media (prefers-color-scheme: dark) {
